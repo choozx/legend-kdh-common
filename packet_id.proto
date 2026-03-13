@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package game;
+
+option csharp_namespace = "kdh_game_server.Packets.Proto";
+
+enum PacketId {
+  NONE = 0;
+
+  // Auth (1~99)
+  LOGIN = 1;
+  CREATE_ACCOUNT = 2;
+  MOVE = 3;
+  ATTACK = 4;
+  LOGOUT = 5;
+  CREATE_CHARACTER = 6;
+}

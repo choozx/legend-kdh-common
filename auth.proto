@@ -27,6 +27,18 @@ message LoginResponse {
   int64 uid = 3;
 }
 
+// 로그아웃
+message LogOutRequest {
+  string username = 1;
+  string password = 2;
+}
+
+message LogOutResponse {
+  bool success = 1;
+  string message = 2;
+  int64 uid = 3;
+}
+
 // 캐릭터 생성
 message CreateCharacterRequest {
   string nickname = 1;

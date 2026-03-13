@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+package game;
+
+option csharp_namespace = "kdh_game_server.Packets.Proto";
+
+// 이동
+message MoveRequest {
+  float x = 1;
+  float y = 2;
+  float z = 3;
+}
+
+message MoveResponse {
+  int64 uid = 1;
+  float x = 2;
+  float y = 3;
+  float z = 4;
+}
+
+// 공격
+message AttackRequest {
+  int64 target_uid = 1;
+  int32 skill_id = 2;
+}
+
+message AttackResponse {
+  bool success = 1;
+  int64 target_uid = 2;
+  int32 damage = 3;
+}

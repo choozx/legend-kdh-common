@@ -1,0 +1,38 @@
+syntax = "proto3";
+
+package game;
+
+option csharp_namespace = "kdh_game_server.Packets.Proto";
+
+// 계정 생성
+message CreateAccountRequest {
+  string username = 1;
+  string password = 2;
+}
+
+message CreateAccountResponse {
+  bool success = 1;
+  string message = 2;
+}
+
+// 로그인
+message LoginRequest {
+  string username = 1;
+  string password = 2;
+}
+
+message LoginResponse {
+  bool success = 1;
+  string message = 2;
+  int64 uid = 3;
+}
+
+// 캐릭터 생성
+message CreateCharacterRequest {
+  string nickname = 1;
+}
+
+message CreateCharacterResponse {
+  bool success = 1;
+  string message = 2;
+}

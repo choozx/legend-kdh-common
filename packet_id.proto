@@ -15,4 +15,5 @@ enum PacketId {
   LOGOUT = 5;
   CREATE_CHARACTER = 6;
   GAME_ENTER = 7;
+  ERROR = 8;
 }

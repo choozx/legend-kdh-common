@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+package game;
+
+option csharp_namespace = "kdh_game_server.Packets.Proto";
+
+enum ErrorCode {
+  ERROR_NONE = 0;
+  INVALID_CREDENTIALS = 1;
+  ALREADY_LOGGED_IN = 2;
+  DUPLICATE_ACCOUNT = 3;
+  DUPLICATE_NICKNAME = 4;
+  CHARACTER_NOT_FOUND = 5;
+  LOGIN_REQUIRED = 6;
+  INTERNAL_ERROR = 7;
+}
+
+message ErrorResponse {
+  ErrorCode error_code = 1;
+  string message = 2;
+}

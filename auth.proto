@@ -4,6 +4,8 @@ package game;
 
 option csharp_namespace = "kdh_game_server.Packets.Proto";
 
+import "object.proto";
+
 // 계정 생성
 message CreateAccountRequest {
   string username = 1;
@@ -48,4 +50,15 @@ message CreateCharacterRequest {
 message CreateCharacterResponse {
   bool success = 1;
   string message = 2;
+}
+
+// 게임 입장
+message EnterGameRequest {
+  int64 uid = 1;
+  int64 cuid = 2;
+}
+
+message EnterGameResponse {
+  bool success = 1;
+  CharacterPt character_info = 2;
 }

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package game;
+
+option csharp_namespace = "kdh_game_server.Packets.Proto";
+
+// 캐릭터
+message CharacterPt {
+  int64 cuid = 1;
+  string nickname = 2;
+  int32 level = 3;
+  int32 exp = 4;
+}

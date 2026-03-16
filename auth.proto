@@ -27,6 +27,7 @@ message LoginResponse {
   bool success = 1;
   string message = 2;
   int64 uid = 3;
+  repeated CharacterPt characters = 4;
 }
 
 // 로그아웃

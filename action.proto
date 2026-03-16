@@ -4,11 +4,19 @@ package game;
 
 option csharp_namespace = "kdh_game_server.Packets.Proto";
 
+enum MoveState {
+  IDLE = 0;
+  WALK = 1;
+  RUN = 2;
+  JUMP = 3;
+}
+
 // 이동
 message MoveRequest {
   float x = 1;
   float y = 2;
   float z = 3;
+  MoveState state = 4;
 }
 
 message MoveResponse {
@@ -16,6 +24,7 @@ message MoveResponse {
   float x = 2;
   float y = 3;
   float z = 4;
+  MoveState state = 5;
 }
 
 // 공격

@@ -41,12 +41,18 @@ message AttackResponse {
 
 // 마을 입장
 message EnterVillageRequest {
-  int64 target_uid = 1;
-  int32 skill_id = 2;
+  int32 villageCode = 1;
 }
 
 message EnterVillageResponse {
   bool success = 1;
-  int64 target_uid = 2;
-  int32 damage = 3;
+}
+
+// 마을 퇴장
+message LeaveVillageRequest {
+  int32 villageCode = 1;
+}
+
+message LeaveVillageResponse {
+  bool success = 1;
 }

@@ -10,10 +10,15 @@ enum PacketId {
   // Auth (1~99)
   LOGIN = 1;
   CREATE_ACCOUNT = 2;
-  MOVE = 3;
-  ATTACK = 4;
-  LOGOUT = 5;
-  CREATE_CHARACTER = 6;
-  GAME_ENTER = 7;
-  ERROR = 8;
+  LOGOUT = 3;
+  CREATE_CHARACTER = 4;
+  GAME_ENTER = 5;
+  
+  // Action (100~)
+  MOVE = 100;
+  ATTACK = 101;
+  VILLAGE_ENTER = 102;
+  VILLAGE_LEAVE = 103;
+  
+  ERROR = 9999;
 }

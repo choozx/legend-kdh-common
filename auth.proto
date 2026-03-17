@@ -44,8 +44,7 @@ message LogOutResponse {
 
 // 캐릭터 생성
 message CreateCharacterRequest {
-  int64 uid = 1;
-  string nickname = 2;
+  string nickname = 1;
 }
 
 message CreateCharacterResponse {
@@ -55,8 +54,7 @@ message CreateCharacterResponse {
 
 // 게임 입장
 message EnterGameRequest {
-  int64 uid = 1;
-  int64 cuid = 2;
+  int64 cuid = 1;
 }
 
 message EnterGameResponse {

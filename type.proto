@@ -11,4 +11,8 @@ enum MoveState {
   JUMP = 3;
 }
 
-
+enum Condition {
+  STUN = 0;
+  BURN = 1;
+  POISION = 2;
+}

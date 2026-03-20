@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package game;
+
+option csharp_namespace = "kdh_game_server.Packets.Proto";
+
+enum MoveState {
+  IDLE = 0;
+  WALK = 1;
+  RUN = 2;
+  JUMP = 3;
+}
+
+

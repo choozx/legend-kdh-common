@@ -4,12 +4,8 @@ package game;
 
 option csharp_namespace = "kdh_game_server.Packets.Proto";
 
-enum MoveState {
-  IDLE = 0;
-  WALK = 1;
-  RUN = 2;
-  JUMP = 3;
-}
+import "type.proto";
+import "object.proto";
 
 // 이동
 message MoveRequest {
@@ -39,18 +35,19 @@ message AttackResponse {
   int32 damage = 3;
 }
 
-// 몬스터 스폰/디스폰 알림
-message MonsterInfo {
-  int64 object_id = 1;
-  int32 monster_id = 2;
-  float x = 3;
-  float z = 4;
-  int32 hp = 5;
-  int32 max_hp = 6;
+// 공격 (싱글플레이 전용)
+message HitRequest {
+  int32 skill_id = 1;
+  repeated int64 target_ids = 2;
 }
 
+message HitResponse {
+  bool success = 1;
+}
+
+// 몬스터 스폰/디스폰 알림
 message MonsterSpawnNotify {
-  repeated MonsterInfo monsters = 1;
+  repeated MonsterPt monsters = 1;
 }
 
 message MonsterDespawnNotify {

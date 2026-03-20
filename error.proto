@@ -13,6 +13,8 @@ enum ErrorCode {
   CHARACTER_NOT_FOUND = 5;
   LOGIN_REQUIRED = 6;
   INTERNAL_ERROR = 7;
+  CANNOT_FOUND_SKILL_ID = 8;
+  CANNOT_FOUND_TARGET = 9;
 }
 
 message ErrorResponse {

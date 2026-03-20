@@ -39,7 +39,8 @@ message AttackResponse {
 message MonsterInfo {
   MonsterPt monster = 1;
   int32 damage = 2;
-  repeated Condition conditions = 3;
+  bool is_dead = 3;
+  repeated Condition conditions = 4;
 }
 
 // 몬스터 스폰/디스폰 알림

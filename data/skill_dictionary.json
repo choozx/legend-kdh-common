@@ -1,0 +1,47 @@
+[
+  {
+    "idx": 1,
+    "name": "기본공격",
+    "type": "single",
+    "angle": 0,
+    "range": 2.0,
+    "cooldown_ms": 500,
+    "damage_rate": 100
+  },
+  {
+    "idx": 2,
+    "name": "강타",
+    "type": "single",
+    "angle": 0,
+    "range": 3.0,
+    "cooldown_ms": 3000,
+    "damage_rate": 180
+  },
+  {
+    "idx": 3,
+    "name": "회전참",
+    "type": "area",
+    "angle": 360,
+    "range": 4.0,
+    "cooldown_ms": 5000,
+    "damage_rate": 120
+  },
+  {
+    "idx": 4,
+    "name": "전방찌르기",
+    "type": "area",
+    "angle": 45,
+    "range": 6.0,
+    "cooldown_ms": 8000,
+    "damage_rate": 200
+  },
+  {
+    "idx": 5,
+    "name": "지진",
+    "type": "area",
+    "angle": 360,
+    "range": 8.0,
+    "cooldown_ms": 12000,
+    "damage_rate": 150
+  }
+]

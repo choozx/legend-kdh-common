@@ -1,0 +1,42 @@
+[
+  {
+    "hp": 100,
+    "idx": 1,
+    "name": "슬라임",
+    "attack": 10,
+    "defense": 5,
+    "exp_reward": 20
+  },
+  {
+    "hp": 200,
+    "idx": 2,
+    "name": "고블린",
+    "attack": 25,
+    "defense": 10,
+    "exp_reward": 50
+  },
+  {
+    "hp": 300,
+    "idx": 3,
+    "name": "늑대",
+    "attack": 35,
+    "defense": 15,
+    "exp_reward": 80
+  },
+  {
+    "hp": 500,
+    "idx": 4,
+    "name": "오크",
+    "attack": 50,
+    "defense": 25,
+    "exp_reward": 150
+  },
+  {
+    "hp": 800,
+    "idx": 5,
+    "name": "트롤",
+    "attack": 70,
+    "defense": 40,
+    "exp_reward": 300
+  }
+]

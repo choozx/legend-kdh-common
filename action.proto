@@ -40,7 +40,9 @@ message MonsterInfo {
   MonsterPt monster = 1;
   int32 damage = 2;
   bool is_dead = 3;
-  repeated Condition conditions = 4;
+  int32 exp = 4;
+  repeated ItemPt rewards = 5;
+  repeated Condition conditions = 6;
 }
 
 // 몬스터 스폰/디스폰 알림

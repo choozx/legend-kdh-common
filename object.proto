@@ -21,3 +21,8 @@ message MonsterPt {
   int32 hp = 6;
   int32 max_hp = 7;
 }
+
+message ItemPt {
+  int32 itemIdx = 1;
+  int32 quantity = 2;
+}

@@ -71,3 +71,23 @@ message LeaveVillageRequest {
 message LeaveVillageResponse {
   bool success = 1;
 }
+
+// 퀘스트 수락
+message AcceptQuestRequest {
+  int32 quest_id = 1;
+}
+
+message AcceptQuestResponse {
+  bool success = 1;
+  QuestPt quest = 2;
+}
+
+// 퀘스트 보상
+message RewardQuestRequest {
+  int32 quest_id = 1;
+}
+
+message RewardQuestResponse {
+  bool success = 1;
+  repeated ItemPt rewards = 2;
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "idx": 1,
+    "name": "마을 촌장",
+    "location": 1,
+    "pos_x": 50.0,
+    "pos_z": 50.0
+  },
+  {
+    "idx": 2,
+    "name": "대장장이",
+    "location": 1,
+    "pos_x": 80.0,
+    "pos_z": 30.0
+  },
+  {
+    "idx": 3,
+    "name": "잡화 상인",
+    "location": 1,
+    "pos_x": 60.0,
+    "pos_z": 70.0
+  }
+]

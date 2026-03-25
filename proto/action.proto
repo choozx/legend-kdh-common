@@ -72,6 +72,16 @@ message LeaveVillageResponse {
   bool success = 1;
 }
 
+// NPC 대화 (수락 가능한 퀘스트 목록 조회)
+message TalkNpcRequest {
+  int32 npc_idx = 1;
+}
+
+message TalkNpcResponse {
+  bool success = 1;
+  repeated QuestPt available_quests = 2;
+}
+
 // 퀘스트 수락
 message AcceptQuestRequest {
   int32 quest_id = 1;

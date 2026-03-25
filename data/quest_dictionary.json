@@ -12,6 +12,7 @@
     "is_repeatable": false,
     "event_idx": 0,
     "reward_exp": 100,
+    "npc_idx": 1,
     "reward_item_idx": 1,
     "reward_item_count": 3
   },
@@ -27,6 +28,7 @@
     "prerequisite_quest_idx": 1,
     "is_repeatable": false,
     "event_idx": 0,
+    "npc_idx": 1,
     "reward_exp": 300,
     "reward_item_idx": 11,
     "reward_item_count": 1
@@ -43,6 +45,7 @@
     "prerequisite_quest_idx": 2,
     "is_repeatable": false,
     "event_idx": 0,
+    "npc_idx": 1,
     "reward_exp": 500,
     "reward_item_idx": 13,
     "reward_item_count": 1
@@ -59,6 +62,7 @@
     "prerequisite_quest_idx": 3,
     "is_repeatable": false,
     "event_idx": 0,
+    "npc_idx": 1,
     "reward_exp": 1000,
     "reward_item_idx": 14,
     "reward_item_count": 1
@@ -75,6 +79,7 @@
     "prerequisite_quest_idx": 0,
     "is_repeatable": false,
     "event_idx": 0,
+    "npc_idx": 3,
     "reward_exp": 50,
     "reward_item_idx": 4,
     "reward_item_count": 100
@@ -91,6 +96,7 @@
     "prerequisite_quest_idx": 0,
     "is_repeatable": false,
     "event_idx": 0,
+    "npc_idx": 2,
     "reward_exp": 120,
     "reward_item_idx": 4,
     "reward_item_count": 200
@@ -107,6 +113,7 @@
     "prerequisite_quest_idx": 0,
     "is_repeatable": false,
     "event_idx": 0,
+    "npc_idx": 1,
     "reward_exp": 200,
     "reward_item_idx": 3,
     "reward_item_count": 5
@@ -123,6 +130,7 @@
     "prerequisite_quest_idx": 0,
     "is_repeatable": true,
     "event_idx": 0,
+    "npc_idx": 3,
     "reward_exp": 30,
     "reward_item_idx": 4,
     "reward_item_count": 50
@@ -139,6 +147,7 @@
     "prerequisite_quest_idx": 0,
     "is_repeatable": true,
     "event_idx": 0,
+    "npc_idx": 3,
     "reward_exp": 80,
     "reward_item_idx": 4,
     "reward_item_count": 150
@@ -155,6 +164,7 @@
     "prerequisite_quest_idx": 0,
     "is_repeatable": false,
     "event_idx": 0,
+    "npc_idx": 2,
     "reward_exp": 150,
     "reward_item_idx": 3,
     "reward_item_count": 3

@@ -142,5 +142,21 @@
     "reward_exp": 80,
     "reward_item_idx": 4,
     "reward_item_count": 150
+  },
+  {
+    "idx": 13,
+    "name": "고블린 이빨 보유",
+    "description": "고블린 이빨을 20개 이상 보유하세요.",
+    "quest_category": "sub",
+    "quest_type": "possess",
+    "target_idx": 6,
+    "target_count": 20,
+    "required_level": 3,
+    "prerequisite_quest_idx": 0,
+    "is_repeatable": false,
+    "event_idx": 0,
+    "reward_exp": 150,
+    "reward_item_idx": 3,
+    "reward_item_count": 3
   }
 ]

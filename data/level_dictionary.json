@@ -1,0 +1,12 @@
+[
+  { "idx": 1, "required_exp": 0 },
+  { "idx": 2, "required_exp": 100 },
+  { "idx": 3, "required_exp": 300 },
+  { "idx": 4, "required_exp": 600 },
+  { "idx": 5, "required_exp": 1000 },
+  { "idx": 6, "required_exp": 1500 },
+  { "idx": 7, "required_exp": 2200 },
+  { "idx": 8, "required_exp": 3100 },
+  { "idx": 9, "required_exp": 4200 },
+  { "idx": 10, "required_exp": 5500 }
+]

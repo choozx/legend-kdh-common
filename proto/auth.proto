@@ -60,4 +60,5 @@ message EnterGameRequest {
 message EnterGameResponse {
   bool success = 1;
   CharacterPt character_info = 2;
+  repeated QuestPt quests = 3;
 }

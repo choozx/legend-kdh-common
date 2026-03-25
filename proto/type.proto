@@ -16,3 +16,10 @@ enum Condition {
   BURN = 1;
   POISION = 2;
 }
+
+enum QuestState {
+  LOCK = 0;
+  PROGRESS = 1;
+  COMPLETED = 2;
+  REWARDED = 3;
+}

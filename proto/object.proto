@@ -4,6 +4,8 @@ package game;
 
 option csharp_namespace = "kdh_game_server.Packets.Proto";
 
+import "type.proto";
+
 // 캐릭터
 message CharacterPt {
   int64 cuid = 1;
@@ -25,4 +27,11 @@ message MonsterPt {
 message ItemPt {
   int32 itemIdx = 1;
   int32 quantity = 2;
+}
+
+message QuestPt {
+  int64 idx = 1;
+  int32 quest_id = 2;
+  QuestState state = 3;
+  int32 value = 4;
 }

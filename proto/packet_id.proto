@@ -25,6 +25,7 @@ enum PacketId {
   QUEST_ACCEPT = 107;
   QUEST_REWARD = 108;
   QUEST_UPDATE = 109;
+  LEVEL_UP = 110;
 
   ERROR = 9999;
 }

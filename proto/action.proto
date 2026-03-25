@@ -106,3 +106,9 @@ message RewardQuestResponse {
 message QuestUpdateNotify {
   QuestPt quest = 1;
 }
+
+// 레벨업 노티
+message LevelUpNotify {
+  int32 level = 1;
+  int32 exp = 2;
+}
